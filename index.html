@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Kalkulator Gw</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial;
+      margin-top: 50px;
+    }
+    input {
+      width: 200px;
+      height: 40px;
+      font-size: 20px;
+      text-align: right;
+    }
+    button {
+      width: 50px;
+      height: 50px;
+      font-size: 20px;
+      margin: 5px;
+    }
+  </style>
+</head>
+<body>
+
+<h2>Kalkulator 🧮</h2>
+
+<input type="text" id="layar" readonly><br>
+
+<button onclick="tambah('1')">1</button>
+<button onclick="tambah('2')">2</button>
+<button onclick="tambah('3')">3</button>
+<button onclick="tambah('+')">+</button><br>
+
+<button onclick="tambah('4')">4</button>
+<button onclick="tambah('5')">5</button>
+<button onclick="tambah('6')">6</button>
+<button onclick="tambah('-')">-</button><br>
+
+<button onclick="tambah('7')">7</button>
+<button onclick="tambah('8')">8</button>
+<button onclick="tambah('9')">9</button>
+<button onclick="tambah('*')">×</button><br>
+
+<button onclick="tambah('0')">0</button>
+<button onclick="hapus()">C</button>
+<button onclick="hitung()">=</button>
+<button onclick="tambah('/')">÷</button>
+
+<script>
+function tambah(x) {
+  document.getElementById("layar").value += x;
+}
+
+function hapus() {
+  document.getElementById("layar").value = "";
+}
+
+function hitung() {
+  let hasil = eval(document.getElementById("layar").value);
+  document.getElementById("layar").value = hasil;
+}
+</script>
+
+</body>
+  </html>
